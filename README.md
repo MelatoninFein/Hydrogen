@@ -7,7 +7,7 @@
   <br>
 </h1>
 
-<h4 align="center">All your music services in one Windows player.</h4>
+<h4 align="center">All your music services in one player, for Windows and Linux.</h4>
 
 <p align="center">
   <a href="https://github.com/MelatoninFein/Hydrogen/releases/latest"><b>Download</b></a> •
@@ -43,11 +43,15 @@ Music, Deezer** and the music on your own PC.
 
 ## Install
 
-1. Download `hydrogen-setup.exe` from [Releases](https://github.com/MelatoninFein/Hydrogen/releases/latest)
-   and run it. It needs Windows 10 or 11 and no administrator.
-2. If Windows warns about an unknown publisher, choose *More info*, then *Run
-   anyway*. The file is not signed.
-3. Choose a service and click *Log in*. Its own page opens, and closes once you are in.
+Get the file for your PC from [Releases](https://github.com/MelatoninFein/Hydrogen/releases/latest):
+
+- **Windows 10 and 11**: run `hydrogen-setup.exe`. It needs no administrator. If Windows
+  warns about an unknown publisher, choose *More info*, then *Run anyway*. The file is
+  not signed.
+- **Linux Mint 21 and 22, Ubuntu 22.04 and newer**: open `hydrogen-player.deb`. The
+  services play through Chrome, Brave or Edge, so have one of them installed.
+
+Then choose a service and click *Log in*. Its own page opens, and closes once you are in.
 
 ## Privacy
 
