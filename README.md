@@ -42,8 +42,8 @@ Music, Deezer** and the music on your own PC.
 
 ## Install
 
-1. Download `hydrogen-setup.zip` from [Releases](https://github.com/MelatoninFein/Hydrogen/releases/latest)
-   and run the `hydrogen-setup.exe` in it. It needs Windows 10 or 11 and no administrator.
+1. Download `hydrogen-setup.exe` from [Releases](https://github.com/MelatoninFein/Hydrogen/releases/latest)
+   and run it. It needs Windows 10 or 11 and no administrator.
 2. If Windows warns about an unknown publisher, choose *More info*, then *Run
    anyway*. The file is not signed.
 3. Choose a service and click *Log in*. Its own page opens, and closes once you are in.
