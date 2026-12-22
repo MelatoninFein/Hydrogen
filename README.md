@@ -1,8 +1,9 @@
 <h1 align="center">
   <br>
-  <img src="pictures/logo.png" alt="Hydrogen" width="150">
-  <br>
-  Hydrogen
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="pictures/logo-light.png">
+    <img src="pictures/logo-dark.png" alt="Hydrogen" width="460">
+  </picture>
   <br>
 </h1>
 
