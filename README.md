@@ -6,7 +6,7 @@
   <br>
 </h1>
 
-<h4 align="center">All your music services in one Windows player, with a small pill on screen that shows what plays.</h4>
+<h4 align="center">All your music services in one Windows player.</h4>
 
 <p align="center">
   <a href="https://github.com/MelatoninFein/Hydrogen/releases/latest"><b>Download</b></a> •
