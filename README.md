@@ -17,7 +17,7 @@
 </p>
 
 Works with **TIDAL, Spotify, Qobuz, YouTube, YouTube Music, SoundCloud, Apple
-Music, Deezer** and the music on your own PC.
+Music, Deezer, Local music** and ** SO MUCH MORE**!
 
 > [!IMPORTANT]
 > Hydrogen plays through your own account with each service. What you can hear
