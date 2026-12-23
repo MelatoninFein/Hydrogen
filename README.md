@@ -29,6 +29,7 @@ Music, Deezer** and the music on your own PC.
 - **The pill** shows what plays in any app, always on top, in many looks and sizes
 - **Listening party**: friends hear what you play, each on their own service
 - **Videos** in the window or in full screen, and **lyrics** that follow the song
+- **Your own sources**: radio, podcasts, a music server or any website, and downloads of what is yours or free
 - **What's this song?** finds what plays around you
 - **Wrapped** for any month or year
 - **Themes** laid out like the player you are used to, for every service
