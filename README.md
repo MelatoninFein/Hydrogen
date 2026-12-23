@@ -33,13 +33,7 @@ Music, Deezer** and the music on your own PC.
 - **Wrapped** for any month or year
 - **Themes** laid out like the player you are used to, for every service
 
-<p align="center">
-  <img src="pictures/home.png" alt="Playlists and what played recently" width="49%">
-  <img src="pictures/glass.png" alt="A song with its lyrics, in liquid glass" width="49%">
-</p>
-<p align="center">
-  <img src="pictures/pills.png" alt="Some of the looks of the pill" width="80%">
-</p>
+
 
 ## Install
 
