@@ -16,8 +16,7 @@
   <a href="#privacy">Privacy</a>
 </p>
 
-Works with **TIDAL, Spotify, Qobuz, YouTube, YouTube Music, SoundCloud, Apple
-Music, Deezer, Local music** and **SO MUCH MORE**!
+Works with **TIDAL, Spotify, Amazon Music, Qobuz, YouTube, YouTube Music, SoundCloud, Apple Music, Deezer, Local music** and **SO MUCH MORE**!
 
 > [!IMPORTANT]
 > Hydrogen plays through your own account with each service. What you can hear
@@ -26,15 +25,18 @@ Music, Deezer, Local music** and **SO MUCH MORE**!
 ## Key features
 
 - **One search** over every service, and playlists that mix songs from all of them
+- **Home recommendations** built from the services you choose, or switched off per service
 - **The pill** shows what plays in any app, always on top, in many looks and sizes
 - **Listening party**: friends hear what you play, each on their own service
-- **Videos** in the window or in full screen, and **lyrics** that follow the song
-- **Your own sources**: radio, podcasts, a music server or any website, and downloads of what is yours or free
+- **Videos** in the window or in full screen, and **lyrics** that follow the song — saved and custom lyrics come first
+- **Downloads** straight into `Music\Hydrogen`: add download sources under **Settings → Downloads**; archives are unpacked automatically, and a site's CAPTCHA or Cloudflare check opens in its own window for you to complete
+- **Your own sources**: radio, podcasts, a music server or any website
 - **What's this song?** finds what plays around you
 - **Wrapped** for any month or year
 - **Themes** laid out like the player you are used to, for every service
+- **Floating player** in Liquid Glass or cover looks that you can resize, restyle and hide
 
-
+Download sources are ordinary websites, not built-in integrations: what a site allows changes with that site, and only save audio you own or have permission to download.
 
 ## Install
 
