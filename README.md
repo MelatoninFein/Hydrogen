@@ -25,8 +25,10 @@ Works with **TIDAL, Spotify, Amazon Music, Qobuz, YouTube, YouTube Music, SoundC
 ## Key features
 
 - **One search** over every service, and playlists that mix songs from all of them
+- **Native-style queues**: Shuffle mixes the whole loop and updates the queue you see; Repeat All loops that same order even after a manual Next; the queue shows the full loop with wrapped songs under *Then back around* (desktop, compact player and phone)
+- **Folders and playlists your way**: add playlists from TIDAL, Spotify and other sources right from the add-playlist menu; fold and expand playlists inline; create nested folders that hold any mix of playlists, songs and other folders — with no limit on how many playlists a folder can hold
 - **Home recommendations** built from the services you choose, or switched off per service
-- **The pill** shows what plays in any app, always on top, in many looks and sizes. It never hides itself unless you turn it off
+- **The pill** shows what plays in any app, always on top, in many looks and sizes. It never hides itself unless you turn it off, and turning it back on from the tray brings it back safely
 - **Phone remote**: scan the QR from the footer's phone button on the same Wi-Fi to control Hydrogen from your phone — transport, seek, volume up to 200%, search and queue, a queue that mirrors the pill, live synced lyrics you can tap to seek, and Sonos room controls
 - **Listening party**: friends hear what you play, each on their own service
 - **Videos** in the window or in full screen, and **lyrics** that follow the song — saved and custom lyrics come first, with Line, Word and Fill timing that stays in step on the phone remote too
