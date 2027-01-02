@@ -29,7 +29,7 @@ Music, Deezer** and the music on your own PC.
 ## Key features
 
 - **One search** over every service, and playlists that mix songs from all of them
-- **Playlist folders and source imports**: the add-playlist menu imports from the sources you are signed in to, into a folder named for that source; folders hold playlists, songs and nested folders in any mix; playlists drag to a new order or between folders
+- **Playlist folders and source imports**: the add-playlist menu imports from the sources you are signed in to, into a folder named for that source; folders use the same collapsible heading bar as Playlists, hold playlists, songs and nested folders in any mix, and playlists drag to a new order or between folders
 - **Queues that show and keep the loop**: Shuffle mixes the full loop, Repeat All loops the same order after skips and across the wrap, and the queue panels (full window, compact player, phone) list the songs that come back around
 - **The pill** shows what plays in any app, always on top, in many looks and sizes
 - **Listening party**: friends hear what you play, each on their own service
